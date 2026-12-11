@@ -1,0 +1,40 @@
+/* Reset box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Base page styles */
+html {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: #1f2937;
+  background: #fff;
+}
+
+/* Form controls inherit the page font */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Keep media within its container */
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
